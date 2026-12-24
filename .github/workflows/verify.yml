@@ -27,6 +27,7 @@ jobs:
           for i in {1..60}; do
             if curl -fsS http://127.0.0.1:8080/api/courses | grep -q 'Hibernate'; then
               curl -fsS http://127.0.0.1:8080/ | grep -q 'ORM'
+              pwsh -NoProfile -File docs/walkthrough.ps1
               exit 0
             fi
             sleep 2
