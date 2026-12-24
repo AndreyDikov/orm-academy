@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ORM Academy · Учебный кабинет</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <strong class="brand"><svg viewBox="0 0 36 36" width="36" height="36" aria-hidden="true">
+        <rect width="36" height="36" rx="10" fill="#5045d7"/>
+        <path d="M6 13 18 7l12 6-12 6zM6 18l12 6 12-6M6 23l12 6 12-6" fill="none" stroke="white" stroke-width="2.1" stroke-linejoin="round"/>
+      </svg>ORM Academy</strong>
+      <label>Курс<select id="course"></select></label>
+      <label>Студент<select id="student"></select></label>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="banner">
+      <div>
+        <div class="meta" id="category">Учебный кабинет</div>
+        <h1 id="title">Загрузка курса…</h1>
+        <p id="description"></p>
+        <div id="teacher"></div>
+      </div>
+      <svg viewBox="0 0 320 166" aria-hidden="true" class="database">
+        <defs>
+          <linearGradient id="shade"><stop stop-color="#9589ff"/><stop offset="1" stop-color="#5441cc"/></linearGradient>
+          <g id="layer">
+            <path d="M-54 0v24a54 20 0 0 0 108 0V0" fill="url(#shade)" stroke="#d4cfff" stroke-width="1.5"/>
+            <ellipse rx="54" ry="20" fill="#bcb5ff" stroke="#edeaff" stroke-width="1.5"/>
+            <circle cx="30" cy="27" r="3" fill="#98ffda"/>
+            <circle cx="39" cy="24" r="3" fill="#fff"/>
+          </g>
+        </defs>
+        <g fill="none" stroke="#a49cff" stroke-width="1.5">
+          <path d="M4 50h58l38 35h110l36-33h64M59 139l38-35h121l36 32h45" stroke-dasharray="5 5"/>
+          <circle cx="6" cy="50" r="4"/><circle cx="310" cy="52" r="4"/><circle cx="59" cy="139" r="4"/>
+          <path d="M259 19v18m-9-9h18M47 86v12m-6-6h12" stroke="#8ff6d2"/>
+        </g>
+        <use href="#layer" x="158" y="106"/><use href="#layer" x="158" y="71"/><use href="#layer" x="158" y="36"/>
+        <path d="M143 36l15-6 15 6-15 6z" fill="#5948cd"/>
+      </svg>
+    </section>
+    <div class="strip">
+      <span id="summary"></span>
+      <button id="enroll" class="outline" hidden></button>
+    </div>
+    <div id="notice" role="status" hidden></div>
+    <div class="layout">
+      <aside><h2>Программа курса</h2><nav id="program" aria-label="Программа курса"></nav></aside>
+      <article id="detail"></article>
+    </div>
+  </main>
+  <footer class="wrap">ORM Academy &nbsp; / &nbsp; Учебный режим без авторизации</footer>
+</body>
+</html>
